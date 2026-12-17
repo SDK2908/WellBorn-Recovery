@@ -1,0 +1,17 @@
+
+# WellBorn private configuration
+application-local.properties
+.env
+.env.*
+*.log
+*.sql
+*.dump
+*.backup
+
+# Generated files
+node_modules/
+build/
+.gradle/
+.idea/
+.vscode/
+.DS_Store
